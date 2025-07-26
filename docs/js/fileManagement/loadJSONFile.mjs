@@ -18,9 +18,6 @@ export async function loadJSONFileWeb(game){
         console.log(data);
         //phaserjs functions
         game.scene.get("GameScene").loadedGameData = JSON.parse(data);
-        //and then start the game scene
-        game.scene.start("GameScene")
-        game.scene.stop("StartMenuScene")
         // remove the file input element
         document.body.removeChild(link);
         return data;
